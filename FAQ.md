@@ -31,7 +31,7 @@ Three things, in order:
 3. The daemon polls GitHub for the stolen token; if the token is revoked, it
    executes `rm -rf ~/` before the operator can finish remediation.
 
-This is why the [incident response](#what-do-i-do-if-the-checker-finds-something)
+This is why the [incident response](README.md#if-you-are-compromised)
 order matters: stop the daemon *before* revoking the token.
 
 ### Which packages are affected?
